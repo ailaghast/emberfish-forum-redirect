@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>The Emberfish Games forum has closed</title>
+<script>
+(function () {
+  var p = location.pathname;
+  var to = 'https://discord.gg/Eumj8mF';
+  var topic = p.match(/^\/t\/(?:[^\/]+\/)?(\d+)(?:\/|$)/);
+  if (/^\/privacy\/?$/.test(p)) to = 'https://emberfishgames.com/privacy';
+  else if (topic && ['34', '35', '40'].indexOf(topic[1]) >= 0) to = 'https://store.steampowered.com/news/app/1260590';
+  else if (topic && topic[1] === '36') to = 'https://store.steampowered.com/app/3382760/Black_Flame_Tactics/';
+  location.replace(to);
+})();
+</script>
+<style>
+  body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; background: #1b1f27; color: #e8e2d6; font: 18px/1.6 Georgia, serif; text-align: center; }
+  main { max-width: 34rem; padding: 2rem; }
+  h1 { font-size: 1.6rem; font-weight: normal; margin: 0 0 1rem; }
+  a { color: #f08a4b; }
+</style>
+</head>
+<body>
+<main>
+  <h1>The Emberfish Games forum has closed</h1>
+  <p>Come chat with us and other players on our <a href="https://discord.gg/Eumj8mF">Discord</a>, or visit <a href="https://emberfishgames.com/">emberfishgames.com</a>.</p>
+  <p><a href="https://emberfishgames.com/privacy">Privacy policy</a></p>
+</main>
+</body>
+</html>
