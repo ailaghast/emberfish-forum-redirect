@@ -9,10 +9,15 @@
 (function () {
   var p = location.pathname;
   var to = 'https://discord.gg/Eumj8mF';
+  var topics = {
+    '34': 'https://emberfishgames.com/blog#black-flame-tactics-announced-hadean-tactics-3.0-update--3-0-patch-notes',
+    '35': 'https://emberfishgames.com/blog#black-flame-tactics-announced-hadean-tactics-3.0-update',
+    '36': 'https://store.steampowered.com/app/3382760/Black_Flame_Tactics/',
+    '40': 'https://emberfishgames.com/blog#hadean-tactics-out-now-on-nintendo-switch'
+  };
   var topic = p.match(/^\/t\/(?:[^\/]+\/)?(\d+)(?:\/|$)/);
   if (/^\/privacy\/?$/.test(p)) to = 'https://emberfishgames.com/privacy';
-  else if (topic && ['34', '35', '40'].indexOf(topic[1]) >= 0) to = 'https://store.steampowered.com/news/app/1260590';
-  else if (topic && topic[1] === '36') to = 'https://store.steampowered.com/app/3382760/Black_Flame_Tactics/';
+  else if (topic && topics[topic[1]]) to = topics[topic[1]];
   location.replace(to);
 })();
 </script>
